@@ -13,8 +13,9 @@ My research interests focus on applied cryptography and data security, with a pa
 
 <h2 id="news">🔥 News</h2>
 
-* 2026.05: Joined Shaanxi Normal University as a Lecturer and joined [Prof. Yong Yu](https://ccs.snnu.edu.cn/info/1016/2301.htm)'s research group.
-* 2025.12: Received my Ph.D. degree in Cyber Security from Xidian University.
+* 2026.08.26: Our latest work, “Boosting Query Recovery against Encrypted Databases: High-Accuracy and Efficient Inference Attacks Using Minimal Leakage,” has been accepted to **ACM CCS 2026**!
+* 2026.05.06: Joined Shaanxi Normal University as a Lecturer and joined [Prof. Yong Yu](https://ccs.snnu.edu.cn/info/1016/2301.htm)'s research group.
+* 2025.12.25: Received my Ph.D. degree in Cyber Security from Xidian University.
 
 
 <h2 id="publications">📝 Publications</h2>
