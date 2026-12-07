@@ -22,55 +22,59 @@ My research interests focus on applied cryptography and data security, with a pa
 
 \* Corresponding author; \# Co-first author.
   
-1. [Flash: Practical Volume-Hiding Encrypted Conjunctive Multi-Map with Optimal Overhead](https://ieeexplore.ieee.org/document/11129933) <br> 
+1. [Boosting Query Recovery against Encrypted Databases: High-Accuracy and Efficient Inference Attacks Using Minimal Leakage](https://dl.acm.org/doi/abs/10.1145/3830454.3846714) <br> 
+**Jiaojiao Wu**, Lei Zhang, Jianfeng Wang, Shi-Feng Sun and Xiaofeng Chen<br>
+*ACM SIGSAC Conference on Computer and Communications Security (ACM CCS 2026)*, pp. 1060-1074, 2026.
+
+2. [Flash: Practical Volume-Hiding Encrypted Conjunctive Multi-Map with Optimal Overhead](https://ieeexplore.ieee.org/document/11129933) <br> 
 **Jiaojiao Wu**, Jianfeng Wang, Shi-Feng Sun, and Xiaofeng Chen<br>
 *IEEE Transactions on Dependable and Secure Computing*, vol. 22(6), pp. 7802-7817, 2025.
 
-2. [False-positive-free Wildcard Queries with Dual Wildcard Flexibility and Enhanced Efficiency](https://ieeexplore.ieee.org/document/11218174)<br> 
+3. [False-positive-free Wildcard Queries with Dual Wildcard Flexibility and Enhanced Efficiency](https://ieeexplore.ieee.org/document/11218174)<br> 
 **Jiaojiao Wu**, Wanxuan Huang, Jianfeng Wang, Shi-Feng Sun, and Xiaofeng Chen<br>
 *IEEE Transactions on Information Forensics and Security*, vol. 20, pp. 12539-12551, 2025.
 
-3. [New Unbounded Verifiable Data Streaming for Batch Query with Almost Optimal Overhead](https://link.springer.com/chapter/10.1007/978-3-031-17140-6_17)<br> 
+4. [New Unbounded Verifiable Data Streaming for Batch Query with Almost Optimal Overhead](https://link.springer.com/chapter/10.1007/978-3-031-17140-6_17)<br> 
 **Jiaojiao Wu**, Jianfeng Wang, Xinwei Yong, Xinyi Huang, and Xiaofeng Chen<br>
 *European Symposium on Research in Computer Security (ESORICS 2022)*, pp. 346-366, 2022.
 
-4. [Compressed Cookies: Practical Wildcard Symmetric Searchable Encryption with Optimized Storage](https://link.springer.com/chapter/10.1007/978-981-96-0954-3_6)<br> 
+5. [Compressed Cookies: Practical Wildcard Symmetric Searchable Encryption with Optimized Storage](https://link.springer.com/chapter/10.1007/978-981-96-0954-3_6)<br> 
 **Jiaojiao Wu**, Kai Du, Jianfeng Wang, Shi-Feng Sun, Yunling Wang, Yong Li, Wenyuan Tian, and Yusen Wang<br>
 *Provable and Practical Security (ProvSec 2024)*, pp. 106-126, 2025.
 
-5. [Robust and Auditable Distributed Data Storage with Scalability in Edge Computing](https://www.sciencedirect.com/science/article/abs/pii/S1570870521000573)<br>
+6. [Robust and Auditable Distributed Data Storage with Scalability in Edge Computing](https://www.sciencedirect.com/science/article/abs/pii/S1570870521000573)<br>
 **Jiaojiao Wu**, Yanping Li, Fang Ren, and Bo Yang<br>
 *Ad Hoc Networks*, vol. 117, article ID. 102494, 2021.
 
-6. [Scalable Equi-Join Queries over Encrypted Database](https://dl.acm.org/doi/pdf/10.1145/3658644.3690377)<br>
+7. [Scalable Equi-Join Queries over Encrypted Database](https://dl.acm.org/doi/pdf/10.1145/3658644.3690377)<br>
 Kai Du, Jianfeng Wang, **Jiaojiao Wu<sup>#</sup>**, and Yunling Wang<br>
 *ACM SIGSAC Conference on Computer and Communications Security (ACM CCS 2024)*, pp. 4002-4016, 2024.
 
-7. [Violin:Powerful Volumetric Injection Attack Against Searchable Encryption with Optimal Injection Size](http://ieeexplore.ieee.org/document/10891733)<br>
+8. [Violin:Powerful Volumetric Injection Attack Against Searchable Encryption with Optimal Injection Size](http://ieeexplore.ieee.org/document/10891733)<br>
 Lei Zhang, Jianfeng Wang, **Jiaojiao Wu<sup>&#42;</sup>***, Yunling Wang, and Shifeng Sun<br>
 *IEEE Transactions on Dependable and Secure Computing*, vol. 22(4), pp. 4103-4115, 2025.
 
-8. [One for All: Efficient Verifiable Dynamic Multi-user Searchable Encryption in the Presence of Corrupted Users](https://www.sciencedirect.com/science/article/pii/S1319157823002574)<br>
+9. [One for All: Efficient Verifiable Dynamic Multi-user Searchable Encryption in the Presence of Corrupted Users](https://www.sciencedirect.com/science/article/pii/S1319157823002574)<br>
 Xianmiao Wang, **Jiaojiao Wu<sup>#</sup>**, and Jianfeng Wang<br>
 *Journal of King Saud University-Computer and Information Sciences*, vol. 35(8), article ID. 101703, 2023.
 
-9. [Xproofs: New Aggregatable and Maintainable Matrix Commitment with Optimal Proof Size](https://link.springer.com/chapter/10.1007/978-3-031-65175-5_33)<br>
+10. [Xproofs: New Aggregatable and Maintainable Matrix Commitment with Optimal Proof Size](https://link.springer.com/chapter/10.1007/978-3-031-65175-5_33)<br>
 Xinwei Yong, **Jiaojiao Wu<sup>#</sup>**, and Jianfeng Wang<br>
 *IFIP International Conference on ICT Systems Security and Privacy Protection (SEC 2024)*, vol. 710, pp. 465-480, 2024.
 
-10. [Efficient Volume-Hiding Encrypted Multi-Maps with Support for Conjunctive Queries](https://link.springer.com/chapter/10.1007/978-3-031-06975-8_27)<br>
+11. [Efficient Volume-Hiding Encrypted Multi-Maps with Support for Conjunctive Queries](https://link.springer.com/chapter/10.1007/978-3-031-06975-8_27)<br>
 Tianci Li, **Jiaojiao Wu**, and Jianfeng Wang<br>
 *IFIP International Conference on ICT Systems Security and Privacy Protection (SEC 2022)*, vol. 648, pp. 467-485, 2022.
 
-11. [Efficient Verifiable Boolean Range Query for Light Client on Blockchain Database](https://link.springer.com/chapter/10.1007/978-3-031-16815-4_2)<br>
+12. [Efficient Verifiable Boolean Range Query for Light Client on Blockchain Database](https://link.springer.com/chapter/10.1007/978-3-031-16815-4_2)<br>
 Jianpeng Gong, **Jiaojiao Wu**, Jianfeng Wang, and Shichong Tan<br>
 *International Conference on Applied Cryptography and Network Security Workshops (ACNS Workshops)*, pp. 15-35, 2022.
 
-12. [Blockchain-Based Self-Auditing Scheme with Batch Verification for Decentralized Storage](https://onlinelibrary.wiley.com/doi/10.1155/2022/6998046)<br>
+13. [Blockchain-Based Self-Auditing Scheme with Batch Verification for Decentralized Storage](https://onlinelibrary.wiley.com/doi/10.1155/2022/6998046)<br>
 Zhonghao Yuan, **Jiaojiao Wu**, Jianpeng Gong, Yao Liu, Guohua Tian, and Jianfeng Wang<br>
 *Wireless Communications and Mobile Computing*, vol. 2022, article ID. 6998046, 2022.
 
-13. [Verifiable Data Streaming with Efficient Update for Intelligent Automation Systems](https://onlinelibrary.wiley.com/doi/abs/10.1002/int.22671)<br>
+14. [Verifiable Data Streaming with Efficient Update for Intelligent Automation Systems](https://onlinelibrary.wiley.com/doi/abs/10.1002/int.22671)<br>
 Meixia Miao, Jianghong Wei, **Jiaojiao Wu**, Kuan-Ching Li, and Willy Susilo<br>
 *International Journal of Intelligent Systems*, vol. 37(2), pp. 1322-1338, 2022.
 
